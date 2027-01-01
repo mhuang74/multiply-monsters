@@ -1,0 +1,16 @@
+# Gradle / build outputs
+.gradle/
+build/
+app/build/
+.kotlin/
+*.iml
+.idea/
+captures/
+.cxx/
+
+# Local machine configuration (Android SDK path)
+local.properties
+
+# OS / editor noise
+.DS_Store
+*.swp

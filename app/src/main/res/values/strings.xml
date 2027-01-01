@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Multiply Monsters</string>
+
+    <!-- Home -->
+    <string name="home_title">Multiply Monsters</string>
+    <string name="home_subtitle">Collect creatures by practicing times tables</string>
+    <string name="home_creature_title">Creature Time</string>
+    <string name="home_creature_subtitle">15 questions • about 5 minutes</string>
+    <string name="home_collection_title">Collection</string>
+    <string name="home_collection_subtitle">%1$d of %2$d discovered</string>
+    <string name="home_race_title">Ghost Race</string>
+    <string name="home_race_locked">Master 10 facts to level 3 (%1$d/10)</string>
+    <string name="home_race_unlocked">Race your best ghost</string>
+    <string name="home_parent">Parent</string>
+    <string name="home_hungry">%1$d hungry</string>
+    <string name="home_hungry_none">All creatures are full</string>
+
+    <!-- Stages -->
+    <string name="creature_stage_egg">Egg</string>
+    <string name="creature_stage_baby">Baby</string>
+    <string name="creature_stage_teen">Teen</string>
+    <string name="creature_stage_adult">Adult</string>
+    <string name="creature_hungry">Hungry</string>
+    <string name="creature_unknown">\?\?\?</string>
+
+    <!-- Creature session -->
+    <string name="session_question">%1$d × %2$d =</string>
+    <string name="session_progress">%1$d / %2$d</string>
+    <string name="session_count_dots">Count the dots!</string>
+    <string name="session_yes">Yes!</string>
+    <string name="session_keep_trying">Count again</string>
+    <string name="session_check">✓</string>
+    <string name="session_backspace">⌫</string>
+    <string name="session_finish_title">Amazing work!</string>
+    <string name="session_finish_subtitle">First-try answers: %1$d of %2$d</string>
+    <string name="session_finish_levelups">Level ups: %1$d</string>
+    <string name="session_done">Done</string>
+    <string name="session_exit_title">Leave session?</string>
+    <string name="session_exit_body">Your progress is already saved. Come back any time!</string>
+    <string name="session_exit_stay">Keep playing</string>
+    <string name="session_exit_leave">Leave</string>
+
+    <!-- Collection -->
+    <string name="collection_title">Collection</string>
+    <string name="collection_progress">%1$d / %2$d discovered</string>
+    <string name="collection_fact_status">%1$d × %2$d — Lv %3$d</string>
+    <string name="collection_close">Close</string>
+    <string name="collection_facts_title">Facts</string>
+
+    <!-- Neighbor hints and skip counting -->
+    <string name="hint_known">%1$d × %2$d = %3$d</string>
+    <string name="hint_add_row">One more %1$d makes %2$d</string>
+    <string name="hint_remove_row">One less %1$d makes %2$d</string>
+    <string name="skip_count_button">Skip count by %1$d</string>
+    <string name="skip_count_title">Skip count by %1$d</string>
+    <string name="skip_count_step">%1$d × %2$d = %3$d</string>
+    <string name="skip_count_done">You counted to %1$d!</string>
+
+    <!-- Ghost race -->
+    <string name="race_title">Ghost Race</string>
+    <string name="race_locked_title">Ghost Race locked</string>
+    <string name="race_locked_body">Get 10 facts to level 3 to unlock. You have %1$d.</string>
+    <string name="race_progress">%1$d / %2$d</string>
+    <string name="race_question">%1$d × %2$d =</string>
+    <string name="race_ghost_time">Ghost %1$s</string>
+    <string name="race_you_time">You %1$s</string>
+    <string name="race_set_ghost">Run to set your ghost!</string>
+    <string name="race_try_again">Try again!</string>
+    <string name="race_yes">Yes!</string>
+    <string name="race_seconds">%1$s s</string>
+    <string name="race_done_title">Race complete!</string>
+    <string name="race_ghost_saved_title">Ghost saved!</string>
+    <string name="race_ghost_saved_body">Your pace is %1$s. Now beat it!</string>
+    <string name="race_beat_ghost_title">You beat the ghost!</string>
+    <string name="race_beat_ghost_body">%1$s vs %2$s — you were %3$s faster!</string>
+    <string name="race_close_title">So close!</string>
+    <string name="race_close_body">%1$s vs %2$s — just %3$s behind. Great racing!</string>
+    <string name="race_slower_body">%1$s vs %2$s. Great racing!</string>
+    <string name="race_new_best">New best time!</string>
+    <string name="race_improved">You got faster by %1$s!</string>
+    <string name="race_again">Race again</string>
+    <string name="race_done">Done</string>
+
+    <!-- Parent -->
+    <string name="parent_title">Parent</string>
+    <string name="parent_gate_title">Adults only</string>
+    <string name="parent_gate_body">What is 13 × 3?</string>
+    <string name="parent_gate_wrong">Not quite, try again.</string>
+    <string name="parent_gate_unlock">Unlock</string>
+    <string name="parent_accuracy">Accuracy</string>
+    <string name="parent_avg_time">Avg answer time</string>
+    <string name="parent_seen">Facts seen</string>
+    <string name="parent_level3">Facts at level 3+</string>
+    <string name="parent_mastered">Mastered (level 5)</string>
+    <string name="parent_races">Ghost races</string>
+    <string name="parent_weakest">Weakest facts</string>
+    <string name="parent_no_weak">Answer some questions to see the weakest facts.</string>
+    <string name="parent_weak_row">%1$d × %2$d — %3$d%% • Lv %4$d • %5$s</string>
+    <string name="parent_sound">Cheerful sounds</string>
+    <string name="parent_reset">Reset all progress</string>
+    <string name="parent_reset_confirm_title">Reset everything?</string>
+    <string name="parent_reset_confirm_body">All creature levels, stats and ghost races will be erased.</string>
+    <string name="parent_reset_yes">Reset</string>
+    <string name="parent_cancel">Cancel</string>
+    <string name="parent_empty_value">—</string>
+    <string name="parent_fact_seen_of">%1$d / %2$d</string>
+
+    <!-- Creature names in catalog id order: (1,1)..(1,10), (2,2)..(2,10), ... (10,10) -->
+    <string-array name="creature_names">
+        <item>Bloop</item>
+        <item>Zuzu</item>
+        <item>Pip</item>
+        <item>Momo</item>
+        <item>Bibi</item>
+        <item>Noodle</item>
+        <item>Fizz</item>
+        <item>Coco</item>
+        <item>Wobble</item>
+        <item>Peachy</item>
+        <item>Twiggy</item>
+        <item>Dott</item>
+        <item>Puff</item>
+        <item>Muffin</item>
+        <item>Sprout</item>
+        <item>Bubbles</item>
+        <item>Pebble</item>
+        <item>Ziggy</item>
+        <item>Snoozle</item>
+        <item>Minty</item>
+        <item>Chomp</item>
+        <item>Wiggles</item>
+        <item>Bumble</item>
+        <item>Zigzag</item>
+        <item>Fluffy</item>
+        <item>Gummy</item>
+        <item>Nibbles</item>
+        <item>Blossom</item>
+        <item>Tater</item>
+        <item>Squishy</item>
+        <item>Pickle</item>
+        <item>Pogo</item>
+        <item>Cheeky</item>
+        <item>Sunbeam</item>
+        <item>Mochi</item>
+        <item>Puddle</item>
+        <item>Doodle</item>
+        <item>Tumble</item>
+        <item>Glimmer</item>
+        <item>Jelly</item>
+        <item>Nori</item>
+        <item>Rascal</item>
+        <item>Pippin</item>
+        <item>Waffle</item>
+        <item>Sprinkles</item>
+        <item>Cuddle</item>
+        <item>Bongo</item>
+        <item>Kiwi</item>
+        <item>Puffin</item>
+        <item>Tofu</item>
+        <item>Mango</item>
+        <item>Gizmo</item>
+        <item>Luna</item>
+        <item>Tango</item>
+        <item>Zippy</item>
+    </string-array>
+</resources>

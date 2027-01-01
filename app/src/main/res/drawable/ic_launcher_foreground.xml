@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft glow -->
+    <path
+        android:fillColor="#8A7BF5"
+        android:pathData="M54,18 a36,36 0 1,0 0,72 a36,36 0 1,0 0,-72 z" />
+    <!-- Egg body -->
+    <path
+        android:fillColor="#FFF3D6"
+        android:pathData="M54,24 a21,27 0 1,0 0,54 a21,27 0 1,0 0,-54 z" />
+    <!-- Egg spots -->
+    <path
+        android:fillColor="#FFB84D"
+        android:pathData="M42,38 a5,5 0 1,0 0,10 a5,5 0 1,0 0,-10 z" />
+    <path
+        android:fillColor="#FF8FB8"
+        android:pathData="M64,58 a4,4 0 1,0 0,8 a4,4 0 1,0 0,-8 z" />
+    <path
+        android:fillColor="#37C9A6"
+        android:pathData="M62,32 a3.5,3.5 0 1,0 0,7 a3.5,3.5 0 1,0 0,-7 z" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#2D2A4A"
+        android:pathData="M45,54 a4,5 0 1,0 0,10 a4,5 0 1,0 0,-10 z" />
+    <path
+        android:fillColor="#2D2A4A"
+        android:pathData="M63,54 a4,5 0 1,0 0,10 a4,5 0 1,0 0,-10 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45.5,56 a1.5,1.5 0 1,0 0,3 a1.5,1.5 0 1,0 0,-3 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63.5,56 a1.5,1.5 0 1,0 0,3 a1.5,1.5 0 1,0 0,-3 z" />
+</vector>

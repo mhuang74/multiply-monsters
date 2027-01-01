@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Traditional Chinese (Taiwan) mirror of every translatable string.
+         These are shown together with the English strings, not switched by locale. -->
+    <string name="app_name_zh">乘法怪獸</string>
+    <string name="home_title_zh">乘法怪獸</string>
+    <string name="home_subtitle_zh">練習乘法表，收集小怪獸</string>
+    <string name="home_creature_title_zh">怪獸時間</string>
+    <string name="home_creature_subtitle_zh">15 題 • 大約 5 分鐘</string>
+    <string name="home_collection_title_zh">收藏冊</string>
+    <string name="home_collection_subtitle_zh">已發現 %1$d / %2$d</string>
+    <string name="home_race_title_zh">幽靈賽跑</string>
+    <string name="home_race_locked_zh">練熟 10 個算式到等級 3（%1$d/10）</string>
+    <string name="home_race_unlocked_zh">和你的最佳幽靈比賽</string>
+    <string name="home_parent_zh">家長</string>
+    <string name="home_hungry_zh">%1$d 隻餓了</string>
+    <string name="home_hungry_none_zh">所有怪獸都吃飽了</string>
+
+    <string name="creature_stage_egg_zh">蛋</string>
+    <string name="creature_stage_baby_zh">寶寶</string>
+    <string name="creature_stage_teen_zh">少年</string>
+    <string name="creature_stage_adult_zh">成年</string>
+    <string name="creature_hungry_zh">餓了</string>
+
+    <string name="session_count_dots_zh">數一數圓點！</string>
+    <string name="session_yes_zh">答對了！</string>
+    <string name="session_keep_trying_zh">再數一次</string>
+    <string name="session_finish_title_zh">太棒了！</string>
+    <string name="session_finish_subtitle_zh">第一次就答對：%1$d / %2$d</string>
+    <string name="session_finish_levelups_zh">升級次數：%1$d</string>
+    <string name="session_done_zh">完成</string>
+    <string name="session_exit_title_zh">要離開嗎？</string>
+    <string name="session_exit_body_zh">進度已經儲存，隨時可以回來！</string>
+    <string name="session_exit_stay_zh">繼續練習</string>
+    <string name="session_exit_leave_zh">離開</string>
+
+    <string name="collection_title_zh">收藏冊</string>
+    <string name="collection_progress_zh">已發現 %1$d / %2$d</string>
+    <string name="collection_fact_status_zh">%1$d × %2$d — 等級 %3$d</string>
+    <string name="collection_close_zh">關閉</string>
+    <string name="collection_facts_title_zh">算式</string>
+
+    <string name="hint_add_row_zh">再多一排 %1$d 就是 %2$d</string>
+    <string name="hint_remove_row_zh">少一排 %1$d 就是 %2$d</string>
+    <string name="skip_count_button_zh">一起數 %1$d</string>
+    <string name="skip_count_title_zh">一起數 %1$d</string>
+    <string name="skip_count_done_zh">你數到 %1$d 了！</string>
+
+    <string name="race_title_zh">幽靈賽跑</string>
+    <string name="race_locked_title_zh">幽靈賽跑還沒解鎖</string>
+    <string name="race_locked_body_zh">讓 10 個算式達到等級 3 就能解鎖，目前有 %1$d 個。</string>
+    <string name="race_ghost_time_zh">幽靈 %1$s</string>
+    <string name="race_you_time_zh">你 %1$s</string>
+    <string name="race_set_ghost_zh">跑一次，創造你的幽靈！</string>
+    <string name="race_try_again_zh">再試一次！</string>
+    <string name="race_yes_zh">答對了！</string>
+    <string name="race_done_title_zh">比賽完成！</string>
+    <string name="race_ghost_saved_title_zh">幽靈已記錄！</string>
+    <string name="race_ghost_saved_body_zh">你的紀錄是 %1$s，現在來超越它！</string>
+    <string name="race_beat_ghost_title_zh">你贏過幽靈了！</string>
+    <string name="race_beat_ghost_body_zh">%1$s 對 %2$s — 你快了 %3$s！</string>
+    <string name="race_close_title_zh">好接近！</string>
+    <string name="race_close_body_zh">%1$s 對 %2$s — 只慢了 %3$s，跑得很棒！</string>
+    <string name="race_slower_body_zh">%1$s 對 %2$s，跑得很棒！</string>
+    <string name="race_new_best_zh">刷新最佳紀錄！</string>
+    <string name="race_improved_zh">你快了 %1$s！</string>
+    <string name="race_again_zh">再比一次</string>
+    <string name="race_done_zh">完成</string>
+
+    <string name="parent_title_zh">家長</string>
+    <string name="parent_gate_title_zh">家長專用</string>
+    <string name="parent_gate_body_zh">13 × 3 是多少？</string>
+    <string name="parent_gate_wrong_zh">不對喔，再試一次。</string>
+    <string name="parent_gate_unlock_zh">解鎖</string>
+    <string name="parent_accuracy_zh">正確率</string>
+    <string name="parent_avg_time_zh">平均作答時間</string>
+    <string name="parent_seen_zh">看過的算式</string>
+    <string name="parent_level3_zh">等級 3 以上的算式</string>
+    <string name="parent_mastered_zh">已精通（等級 5）</string>
+    <string name="parent_races_zh">幽靈賽跑次數</string>
+    <string name="parent_weakest_zh">最需要練習的算式</string>
+    <string name="parent_no_weak_zh">回答一些題目後，這裡會顯示最需要練習的算式。</string>
+    <string name="parent_weak_row_zh">%1$d × %2$d — %3$d%% • 等級 %4$d • %5$s</string>
+    <string name="parent_sound_zh">音效</string>
+    <string name="parent_reset_zh">清除所有進度</string>
+    <string name="parent_reset_confirm_title_zh">要清除全部嗎？</string>
+    <string name="parent_reset_confirm_body_zh">所有怪獸等級、統計資料和幽靈紀錄都會被刪除。</string>
+    <string name="parent_reset_yes_zh">清除</string>
+    <string name="parent_cancel_zh">取消</string>
+
+    <!-- Traditional Chinese creature names in the same catalog order. -->
+    <string-array name="creature_names_zh">
+        <item>布嚕</item>
+        <item>蘇蘇</item>
+        <item>皮皮</item>
+        <item>莫莫</item>
+        <item>比比</item>
+        <item>麵麵</item>
+        <item>飛飛</item>
+        <item>可可</item>
+        <item>晃晃</item>
+        <item>桃桃</item>
+        <item>枝枝</item>
+        <item>點點</item>
+        <item>澎澎</item>
+        <item>瑪芬</item>
+        <item>芽芽</item>
+        <item>泡泡</item>
+        <item>石石</item>
+        <item>奇奇</item>
+        <item>睡睡</item>
+        <item>薄荷</item>
+        <item>咬咬</item>
+        <item>扭扭</item>
+        <item>嗡嗡</item>
+        <item>閃閃</item>
+        <item>毛毛</item>
+        <item>軟軟</item>
+        <item>啃啃</item>
+        <item>花花</item>
+        <item>薯薯</item>
+        <item>軟糖</item>
+        <item>酸黃瓜</item>
+        <item>跳跳</item>
+        <item>調皮</item>
+        <item>陽光</item>
+        <item>麻糬</item>
+        <item>水窪</item>
+        <item>塗鴉</item>
+        <item>滾滾</item>
+        <item>微光</item>
+        <item>果凍</item>
+        <item>海苔</item>
+        <item>淘氣</item>
+        <item>小蘋</item>
+        <item>鬆餅</item>
+        <item>彩糖</item>
+        <item>抱抱</item>
+        <item>邦戈</item>
+        <item>奇異果</item>
+        <item>海鸚</item>
+        <item>豆腐</item>
+        <item>芒果</item>
+        <item>小玩意</item>
+        <item>月月</item>
+        <item>探戈</item>
+        <item>飛快</item>
+    </string-array>
+</resources>
